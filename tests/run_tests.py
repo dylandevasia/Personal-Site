@@ -5,7 +5,7 @@ import re
 import sys
 
 
-SITE_DIR = Path(".")
+SITE_DIR = Path("site/")
 
 
 def require(condition: bool, message: str):
