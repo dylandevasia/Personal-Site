@@ -1,7 +1,7 @@
 {
     "scripts": {
     "dev": "vite site",
-    "build": "vite build site",
+    "build": "vite build",
     "preview": "vite preview"
   },
   "dependencies": {

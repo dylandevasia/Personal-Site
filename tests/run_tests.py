@@ -97,7 +97,7 @@ def test_navigation():
             ):
                 continue
 
-            target = SITE_DIR / link
+            target = SITE_DIR / link.split("#", 1)[0]
 
             require(
                 target.exists(),
