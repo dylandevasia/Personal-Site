@@ -109,9 +109,8 @@ The pipeline ensures that every deployment passes automated validation before pu
 │   ├── __init__.py
 │   └── run_tests.py
 ├── index.html
-├── portfolio.html
-├── qualifications.html
-└── service.html
+├── projects.html
+└── experience.html
 ```
 
 ---

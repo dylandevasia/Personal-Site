@@ -38,9 +38,8 @@ def test_required_pages():
 
     required = [
         "index.html",
-        "portfolio.html",
-        "qualifications.html",
-        "service.html",
+        "projects.html",
+        "experience.html",
     ]
 
     for page in required:
@@ -71,9 +70,8 @@ def test_navigation():
 
     pages = [
         "index.html",
-        "portfolio.html",
-        "qualifications.html",
-        "service.html",
+        "projects.html",
+        "experience.html",
     ]
 
     for page in pages:
