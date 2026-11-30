@@ -1,0 +1,16 @@
+{
+    "scripts": {
+    "dev": "vite site",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "daisyui": "^5.8.3",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "postcss": "^8.5.34",
+    "vite": "^8.4.0"
+  }
+}
